@@ -1,0 +1,8 @@
+{
+  "name": "AI Agent ",
+  "description": "A high-end, futuristic digital intelligence core designed for professional guidance and natural conversation.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
